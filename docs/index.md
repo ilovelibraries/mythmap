@@ -1,15 +1,14 @@
-# Mythmap API overview
+# MythMap API overview
 
 The **MythMap API** is a REST API providing structured mythology data—including cultural traditions, mythological figures, stories/myths, and character relationships—for students, teachers, researchers, mythology enthusiasts, and educational app developers.
 
-> **Prototype vs. Planned v1 Note:** This documentation covers the local **JSON Server** prototype backed by `mythmap-db.json`. Where Subject Matter Expert (SME) specifications describe planned v1 production behavior (such as bearer token authentication or custom error codes), those details are explicitly labeled as **planned** rather than guaranteed by JSON Server out of the box.
+This documentation covers the local **JSON Server** prototype backed by `mythmap-db.json`.
 
-## Base URLs and format
+## Base URL and format
 
 * **Data format:** json (`application/json`)
 * **Local base URL (HTTP):** `http://localhost:3000`
-* **Proposed production base URL (HTTPS):** `https://api.mythmap.example/v1` *(planned)*
-* **API version:** `v1`
+* **Access:** open local read and write access via JSON Server (no authentication required)
 
 ## Resources in `mythmap-db.json`
 
@@ -31,9 +30,7 @@ The database includes four linked resources across eight cultural traditions (`g
 ## Documentation navigation
 
 * **Getting Started:**
-  * [Quick Start](quick-start.md)—
-  Start JSON Server locally with `mythmap-db.json` and send your first `GET` request.
-  * [Authentication & Access Model](authentication.md)—Compare open local JSON Server access with planned v1 Bearer token authentication.
+  * [Quick Start](quick-start.md)—Start JSON Server locally with `mythmap-db.json` and send your first `GET` request.
 * **Concepts:**
   * [Data Model & Resource Relationships](concepts/data-model.md)—Understand entity links, ID conventions, aliases, and UTF-8 support.
 * **Tutorials:**
