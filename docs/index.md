@@ -1,3 +1,8 @@
+---
+title: Overview
+nav_order: 1
+---
+
 # MythMap API overview
 
 The **MythMap API** is a REST API providing structured mythology data—including cultural traditions, mythological figures, stories/myths, and character relationships—for students, teachers, researchers, mythology enthusiasts, and educational app developers.
