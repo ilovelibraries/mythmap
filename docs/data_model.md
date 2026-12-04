@@ -1,3 +1,9 @@
+---
+title: Data Model
+parent: Concepts
+nav_order: 2
+---
+
 # Data model and resource relationships
 
 The **MythMap API** organizes world mythology into four linked REST resources backed by `mythmap-db.json`: **`/cultures`**, **`/characters`**, **`/myths`**, and **`/relationships`**. Understanding how these entities connect helps you query and cross-reference records accurately.
