@@ -1,0 +1,8 @@
+title: MythMap API Documentation
+theme: minima
+
+header_pages:
+  - index.md
+  - quick-start.md
+  - concepts/data-model.md
+  - reference/characters.md
