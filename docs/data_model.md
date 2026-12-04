@@ -1,7 +1,13 @@
 ---
+<<<<<<< Updated upstream
 title: Data Model
 parent: Concepts
 nav_order: 2
+=======
+title: Data model and resource relationships
+parent: Concepts
+nav_order: 1
+>>>>>>> Stashed changes
 ---
 
 # Data model and resource relationships
