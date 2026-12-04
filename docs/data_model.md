@@ -1,6 +1,7 @@
 ---
-title: Data model
-nav_order: 3
+title: Data model and resource relationships
+parent: Concepts
+nav_order: 1
 ---
 
 # Data model and resource relationships
