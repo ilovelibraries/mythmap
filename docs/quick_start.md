@@ -3,7 +3,8 @@ title: Quick start
 parent: Getting started
 nav_order: 1
 ---
-# Quick start
+
+# Quick Start
 
 Follow this guide to run the MythMap API locally using [JSON Server](https://github.com/typicode/json-server) and send your first `GET` request against `mythmap-db.json`.
 

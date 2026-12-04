@@ -1,13 +1,7 @@
 ---
-<<<<<<< Updated upstream
-title: Data Model
-parent: Concepts
-nav_order: 2
-=======
 title: Data model and resource relationships
 parent: Concepts
 nav_order: 1
->>>>>>> Stashed changes
 ---
 
 # Data model and resource relationships
@@ -42,7 +36,7 @@ Every record in the MythMap dataset anchors to one of eight cultural traditions 
 | Resource | Primary Key (`id`) | Foreign Keys & Links | Relationship Behavior |
 | :--- | :--- | :--- | :--- |
 | **`/cultures`** | Slug string (for example, `"greek"`, `"kiche_maya"`) | None (top-level parent) | Defines the civilization, region, time period, and `primarySources` for linked characters, myths, and relationships. |
-| **`/characters`** | Slug string (for example, `"zeus"`, `"jormungandr"`) | `cultureId` → `/cultures/{id}` | Belongs to one primary `cultureId`. Characters do not store a `mythIds` array; instead, myths reference characters. |
+| **`/characters`** | Slug string (for example, `"zeus"`, `"jormungandr"`) | `cultureId` → `/cultures/{id}` | Belongs to one primary `cultureId`. Characters don't store a `mythIds` array; instead, myths reference characters. |
 | **`/myths`** | Slug string (for example, `"binding_of_fenrir"`) | `cultureId` → `/cultures/{id}`<br>`characterIds` → `/characters/{id}` | Links to one `cultureId` and includes an array of participating character IDs in `characterIds`. |
 | **`/relationships`** | Slug string (for example, `"zeus_hera_marriage"`) | `cultureId` → `/cultures/{id}`<br>`sourceCharacterId` → `/characters/{id}`<br>`targetCharacterId` → `/characters/{id}`<br>`mythId` → `/myths/{id}` (optional) | Connects two characters within a `cultureId` and describes their `relationshipType`. `mythId` is `null` when a relationship spans multiple myths or general tradition. |
 
