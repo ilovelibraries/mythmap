@@ -56,5 +56,5 @@ curl "http://localhost:3000/characters?cultureId=greek&_limit=3"
 
 ## Next steps
 
-* Continue to [Create, Update, and Delete Records](manage-characters-myths.md) to practice `POST`, `PATCH`, and `DELETE` requests.
-* Review the [Data Model and Resource Relationships](../concepts/data-model.md) for a full list of supported `cultureId` slugs.
+* Continue to [Create, Update, and Delete Records](https://ilovelibraries.github.io/mythmap/manage-characters-myths.md) to practice `POST`, `PATCH`, and `DELETE` requests.
+* Review the [Data Model and Resource Relationships](https://ilovelibraries.github.io/mythmap/data_model.html) for a full list of supported `cultureId` slugs.
