@@ -39,9 +39,9 @@ The database includes four linked resources across eight cultural traditions (`g
 * **Concepts:**
   * [Data Model & Resource Relationships](https://ilovelibraries.github.io/mythmap/data_model.html)—Understand entity links, ID conventions, aliases, and UTF-8 support.
 * **Tutorials:**
-  * [Filter and Sort Characters by Culture](https://ilovelibraries.github.io/mythmap/tutorial_filter_and_sort_characters_by_culture.html)
-  * [Create, Update, and Delete Records](https://ilovelibraries.github.io/mythmap/tutorial_create_update_and_delete_records.html)
-  * [Explore Myths and Character Relationships](https://ilovelibraries.github.io/mythmap/tutorial_explore_myths_and_character_relationships.html)
+  * [Filter and Sort Characters by Culture](https://ilovelibraries.github.io/mythmap/tutorials/tutorial_filter_and_sort_characters_by_culture.html)
+  * [Create, Update, and Delete Records](https://ilovelibraries.github.io/mythmap/tutorials/tutorial_create_update_and_delete_records.html)
+  * [Explore Myths and Character Relationships](https://ilovelibraries.github.io/mythmap/tutorials/tutorial_explore_myths_and_character_relationships.htmll)
 * **API Reference:**
   * [REST Operations, Filtering & Errors](reference/conventions-and-errors.md)
   * [Characters Reference (`/characters`)](reference/characters.md)
