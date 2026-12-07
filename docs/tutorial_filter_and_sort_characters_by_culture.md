@@ -1,7 +1,6 @@
 ---
 title: Filter and sort characters by culture
-parent: Tutorials
-nav_order: 1
+nav_order: 4
 ---
 
 # Filter and sort characters by culture

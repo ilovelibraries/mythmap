@@ -1,7 +1,6 @@
 ---
 title: Explore myths and character relationships
-parent: Tutorials
-nav_order: 3
+nav_order: 5
 ---
 
 # Explore myths and character relationships
