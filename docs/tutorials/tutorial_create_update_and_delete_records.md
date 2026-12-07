@@ -1,6 +1,7 @@
 ---
 title: Create, update, and delete records
-nav_order: 5
+parent: Tutorials
+nav_order: 2
 ---
 
 # Create, update, and delete records
