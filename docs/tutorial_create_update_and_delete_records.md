@@ -92,5 +92,5 @@ JSON Server removes the entry from `mythmap-db.json` and returns `200 OK` (or `2
 
 ## Next steps
 
-* Proceed to [Explore Myths and Character Relationships](explore-myths-relationships.md) to trace connections across `/myths` and `/relationships`.
-* Return to the [MythMap API Overview](../index.md) to review all four resources.
+* Proceed to [Explore Myths and Character Relationships](https://ilovelibraries.github.io/mythmap/tutorial_explore_myths_and_character_relationships.html) to trace connections across `/myths` and `/relationships`.
+* Return to the [MythMap API Overview](https://ilovelibraries.github.io/mythmap/) to review all four resources.
