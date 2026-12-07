@@ -82,5 +82,5 @@ curl "http://localhost:3000/characters?cultureId=norse"
 
 ## Next steps
 
-* Review the [Data Model and Resource Relationships](concepts/data-model.md) to learn how `cultureId` and `characterIds` connect records across the database.
-* Return to the [MythMap API Overview](index.md) to browse all available endpoints.
+* Review the [Data Model and Resource Relationships](https://ilovelibraries.github.io/mythmap/data_model.html) to learn how `cultureId` and `characterIds` connect records across the database.
+* Return to the [MythMap API Overview](https://ilovelibraries.github.io/mythmap/) to browse all available endpoints.
