@@ -10,7 +10,7 @@ The MythMap API models narrative connections in two ways: `/myths` records list 
 ## Before you begin
 
 * Verify that `npx json-server mythmap-db.json` is running at `http://localhost:3000`.
-* Review the [Data Model and Resource Relationships](../concepts/data-model.md) if you are unfamiliar with `characterIds`, `sourceCharacterId`, and `targetCharacterId`.
+* Review the [Data Model and Resource Relationships](https://ilovelibraries.github.io/mythmap/data_model.html) if you are unfamiliar with `characterIds`, `sourceCharacterId`, and `targetCharacterId`.
 
 ## 1. Retrieve a myth and inspect `characterIds`
 
@@ -54,5 +54,5 @@ curl "http://localhost:3000/myths?cultureId=yoruba"
 
 ## Next steps
 
-* Return to the [MythMap API Overview](../index.md) to explore the reference pages for `/characters`, `/myths`, `/cultures`, and `/relationships`.
-* Review the [Quick Start](../quick-start.md) guide if you need to restart your local JSON Server environment.
+* Return to the [MythMap API Overview](https://ilovelibraries.github.io/mythmap/) to explore the reference pages for `/characters`, `/myths`, `/cultures`, and `/relationships`.
+* Review the [Quick Start](https://ilovelibraries.github.io/mythmap/quick_start.html) guide if you need to restart your local JSON Server environment.
