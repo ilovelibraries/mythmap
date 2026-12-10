@@ -32,3 +32,4 @@ Every record in `/characters` includes a `cultureId` field that links the figure
 
 ```bash
 curl "http://localhost:3000/characters?cultureId=norse"
+```
