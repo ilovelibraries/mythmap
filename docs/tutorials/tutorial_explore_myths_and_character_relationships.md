@@ -8,6 +8,19 @@ nav_order: 3
 
 The MythMap API models narrative connections in two ways: `/myths` records list participating characters in a `characterIds` array, and `/relationships` records define directed links between two characters. In this tutorial, you query both endpoints to trace how figures interact within a cultural tradition.
 
+## Query parameters
+
+Append these URL options after `?` to filter `/relationships` or `/myths` collections (separate multiple parameters with `&`):
+
+| Endpoint | Parameter | Example | Purpose |
+| :--- | :--- | :--- | :--- |
+| `/relationships` | `sourceCharacterId` | `?sourceCharacterId=zeus` | Filters relationships where the specified character ID is the origin/source. |
+| `/relationships` | `targetCharacterId` | `?targetCharacterId=hera` | Filters relationships where the specified character ID is the target. |
+| `/relationships` | `mythId` | `?mythId=binding_of_fenrir` | Isolates relationships tied to a specific myth ID. |
+| `/myths` | `cultureId` | `?cultureId=yoruba` | Filters myths belonging to a specific cultural tradition. |
+
+*(Note: Looking up a single record directly by ID—such as `/myths/binding_of_fenrir` or `/characters/tyr`—uses a **path parameter**, not a query parameter.)*
+
 ## Before you begin
 
 * Verify that `npx json-server mythmap-db.json` is running at `http://localhost:3000`.
@@ -15,13 +28,13 @@ The MythMap API models narrative connections in two ways: `/myths` records list 
 
 ## 1. Retrieve a myth and inspect `characterIds`
 
-Request a specific myth by its slug `id` to see its summary, source text, and participating characters:
+Request a specific myth by its slug `id` in the URL path to see its summary, source text, and participating characters:
 
 ```bash
 curl http://localhost:3000/myths/binding_of_fenrir
 ```
 
-The response includes a `characterIds` array listing each figure involved in the narrative (for example, `["fenrir", "tyr", "odin"]`). You can look up any listed ID directly at `/characters/{id}`:
+The response includes a `characterIds` array listing each figure involved in the narrative (for example, `["fenrir", "tyr", "odin"]`). Look up any listed ID directly at `/characters/{id}`:
 
 ```bash
 curl http://localhost:3000/characters/tyr
@@ -29,7 +42,7 @@ curl http://localhost:3000/characters/tyr
 
 ## 2. Query relationships for a specific character
 
-To find how a character relates to others, filter `/relationships` by `sourceCharacterId` or `targetCharacterId`. For example, retrieve all relationships where `zeus` is the source character:
+To find how a character relates to others, add `?sourceCharacterId=<id>` or `?targetCharacterId=<id>` to `/relationships`. For example, retrieve all relationships where `zeus` is the source character:
 
 ```bash
 curl "http://localhost:3000/relationships?sourceCharacterId=zeus"
@@ -39,7 +52,7 @@ Each returned object describes the `relationshipType` (such as `"parent"`, `"spo
 
 ## 3. Filter relationships tied to a specific myth
 
-Some entries in `/relationships` reference a specific narrative through `mythId`, while broader familial or ongoing ties set `mythId` to `null`. Filter by `mythId` to isolate relationships linked to a single story:
+Some entries in `/relationships` reference a specific narrative through `mythId`, while broader familial or ongoing ties set `mythId` to `null`. Add `?mythId=<id>` to `/relationships` to isolate links from a single story:
 
 ```bash
 curl "http://localhost:3000/relationships?mythId=binding_of_fenrir"
@@ -47,7 +60,7 @@ curl "http://localhost:3000/relationships?mythId=binding_of_fenrir"
 
 ## 4. List all myths within a culture
 
-Combine your `cultureId` knowledge from the first tutorial to browse every myth recorded for a cultural tradition:
+Add `?cultureId=<id>` to `/myths` to browse every myth recorded for a cultural tradition:
 
 ```bash
 curl "http://localhost:3000/myths?cultureId=yoruba"

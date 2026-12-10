@@ -6,7 +6,14 @@ nav_order: 2
 
 # Create, update, and delete records
 
-Because the MythMap prototype runs on JSON Server, you can create, modify, and delete records in `mythmap-db.json` using standard HTTP methods (`POST`, `PATCH`, and `DELETE`) without authentication.
+Because the MythMap prototype runs on JSON Server, you can create, modify, and delete records in `mythmap-db.json` using standard HTTP methods (`POST`, `PATCH`, `PUT`, and `DELETE`) without authentication.
+
+## Query parameters
+
+**None.** Write operations (`POST`, `PATCH`, `PUT`, and `DELETE`) do not use URL query parameters (`?key=value`). Instead:
+
+* **Record targeting** uses a **path parameter** at the end of the URL (`/characters/{id}`).
+* **Record data** is sent inside a **JSON request body** (`-d '{...}'`).
 
 ## Before you begin
 
@@ -42,7 +49,7 @@ JSON Server writes the record to `mythmap-db.json` and returns `201 Created` alo
 
 ## 2. Update specific fields with `PATCH`
 
-Use `PATCH` to modify one or more fields on an existing record without replacing the entire object. For example, add a new alias to `persephone`:
+Use `PATCH` to modify one or more fields on an existing record without replacing the entire object. Include the record `id` in the URL path (for example, `/characters/persephone`):
 
 ```bash
 curl -X PATCH http://localhost:3000/characters/persephone \
@@ -60,7 +67,7 @@ The server returns `200 OK` with the updated character record.
 
 ## 3. Replace an entire record with `PUT`
 
-If you want to overwrite every field on an existing record, send a `PUT` request containing the complete JSON object:
+If you want to overwrite every field on an existing record, send a `PUT` request to `/characters/{id}` containing the complete JSON object:
 
 ```bash
 curl -X PUT http://localhost:3000/characters/persephone \
@@ -83,7 +90,7 @@ curl -X PUT http://localhost:3000/characters/persephone \
 
 ## 4. Delete a record with `DELETE`
 
-Remove a test record by sending a `DELETE` request to its resource URL:
+Remove a test record by sending a `DELETE` request to its resource path (`/characters/{id}`):
 
 ```bash
 curl -X DELETE http://localhost:3000/characters/persephone
@@ -93,5 +100,5 @@ JSON Server removes the entry from `mythmap-db.json` and returns `200 OK` (or `2
 
 ## Next steps
 
-* Proceed to [Explore Myths and Character Relationships](https://ilovelibraries.github.io/mythmap/tutorial_explore_myths_and_character_relationships.html) to trace connections across `/myths` and `/relationships`.
+* Proceed to [Explore Myths and Character Relationships](https://ilovelibraries.github.io/mythmap/tutorials/tutorial_explore_myths_and_character_relationships.html) to trace connections across `/myths` and `/relationships`.
 * Return to the [MythMap API Overview](https://ilovelibraries.github.io/mythmap/) to review all four resources.
